@@ -1,0 +1,11 @@
+﻿  DoubleViewport.cpp
+T:\OpenGL_learning\demo_project1\DoubleViewport\glm\core\type_half.inl(138,12): warning C5033: “register”不再为受支持的存储类
+T:\OpenGL_learning\demo_project1\DoubleViewport\glm\core\type_half.inl(139,12): warning C5033: “register”不再为受支持的存储类
+T:\OpenGL_learning\demo_project1\DoubleViewport\glm\core\type_half.inl(140,12): warning C5033: “register”不再为受支持的存储类
+T:\OpenGL_learning\demo_project1\DoubleViewport\glm\core\func_common.hpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+T:\OpenGL_learning\demo_project1\DoubleViewport\glm\core\func_common.inl(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+T:\OpenGL_learning\demo_project1\DoubleViewport\glm\core\func_integer.hpp(1,1): warning C4819: 该文件包含不能在当前代码页(936)中表示的字符。请将该文件保存为 Unicode 格式以防止数据丢失
+T:\OpenGL_learning\demo_project1\DoubleViewport\DoubleViewport.cpp(184,44): error C2653: “FileSystem”: 不是类或命名空间名称
+T:\OpenGL_learning\demo_project1\DoubleViewport\DoubleViewport.cpp(184,56): error C3861: “getPath”: 找不到标识符
+T:\OpenGL_learning\demo_project1\DoubleViewport\DoubleViewport.cpp(185,45): error C2653: “FileSystem”: 不是类或命名空间名称
+T:\OpenGL_learning\demo_project1\DoubleViewport\DoubleViewport.cpp(185,57): error C3861: “getPath”: 找不到标识符
